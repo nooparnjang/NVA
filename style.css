@@ -424,6 +424,30 @@ h2 span {
         font:calc(10px * 1.45)/1.5 var(--mono);
         letter-spacing:.08em;
 }
+.dossier-tools {
+        display:flex;
+        align-items:center;
+        gap:12px;
+}
+.dossier-close {
+        display:grid;
+        place-items:center;
+        width:42px;
+        height:42px;
+        border:1px solid #713c39;
+        background:#100a09;
+        color:var(--red);
+        font:32px/1 "Segoe UI",Arial,sans-serif;
+        cursor:pointer;
+        transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.dossier-close:hover,
+.dossier-close:focus-visible {
+        border-color:var(--red);
+        background:#28100f;
+        color:#fff;
+        outline:none;
+}
 .profile {
         display:grid;
         grid-template-columns:180px 1fr;
