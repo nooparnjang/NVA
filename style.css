@@ -417,7 +417,9 @@ h2 span {
         margin:0;
 }
 .classified {
-        text-align:right;
+        width:50px;
+        height:42px;
+        text-align:center;
         color:var(--red);
         border:1px solid #713c39;
         padding:6px 10px;
@@ -427,11 +429,15 @@ h2 span {
 .dossier-tools {
         display:flex;
         align-items:center;
+        justify-content: center;
         gap:12px;
 }
 .dossier-close {
-        display:grid;
-        place-items:center;
+        display:flex;
+        justify-content:center;
+        align-items: center;
+        text-align: center;
+        padding-bottom: 5%;
         width:42px;
         height:42px;
         border:1px solid #713c39;
